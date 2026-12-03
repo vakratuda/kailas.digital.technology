@@ -4,132 +4,170 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Send an enquiry, reserve a slot, learn about Kailas Digital Technology and pay securely.">
-<title>My Account, Enquiry and Payments | Kailas Digital Technology</title>
+<title>My Account and Payments | Kailas Digital Technology</title>
 <style>
+:root{color-scheme:dark;--bg:#080e1d;--panel:#111b30;--panel2:#17243b;--line:#30405a;--ink:#edf4ff;--muted:#a7b6d0;--accent:#67d6e8;--gold:#ffc879}
 *{box-sizing:border-box}
-body{margin:0;color:#16372e;background:#f2f5ee;font:17px/1.55 system-ui,sans-serif}
-header,main,footer{width:min(900px,92%);margin:auto}
-header{padding:20px 0;border-bottom:1px solid #bccbbf;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-header nav{display:flex;gap:16px;flex-wrap:wrap}
-main{padding:32px 0}
-h1{font:600 clamp(32px,5vw,52px)/1.1 Georgia,serif;margin:10px 0}
-h2{font-size:24px;margin-top:0}
-section{background:white;padding:clamp(16px,4vw,34px);border:1px solid #cad6ca;border-radius:15px;margin:22px 0}
-label{display:block;font-weight:600;margin:16px 0 5px}
-input,select,textarea{width:100%;padding:12px;border:1px solid #92aaa0;border-radius:7px;font:inherit;background:white;color:inherit}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 85% 0,#18365a 0,transparent 38%),var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+button,input,textarea,select{font:inherit}
+button{cursor:pointer}
+.wrap{max-width:1220px;margin:auto;padding:0 22px}
+.top{position:sticky;top:0;z-index:4;background:#0a1224ef;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:72px}
+.brand{font-weight:850;letter-spacing:.2px}
+.brand span{color:var(--accent)}
+.nav a,.btn{color:var(--ink);text-decoration:none}
+.navlinks{display:flex;gap:18px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+.hero{padding:60px 0 20px}
+.eyebrow{color:var(--accent);font-size:.84rem;font-weight:800;text-transform:uppercase;letter-spacing:2px}
+h1{font-size:clamp(2.2rem,5vw,4rem);line-height:1.1;margin:14px 0 16px;letter-spacing:-1.5px}
+h1 em{font-style:normal;color:var(--accent)}
+h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:0 0 12px}
+.lead{font-size:1.08rem;color:var(--muted);max-width:660px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--line);border-radius:12px;background:var(--panel2);padding:11px 17px;font-weight:700;margin:8px 8px 0 0}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#07182a}
+.btn:hover,.card:hover{border-color:var(--accent)}
+.section{padding:24px 0 30px}
+.card{background:linear-gradient(160deg,var(--panel),#0d1629);border:1px solid var(--line);border-radius:19px;padding:26px;transition:border-color .2s}
+.muted{color:var(--muted)}
+.input,input,select,textarea{width:100%;background:#0a1427;border:1px solid var(--line);border-radius:11px;color:var(--ink);padding:12px 13px;outline:none}
 input[type=checkbox]{width:auto}
-a{color:#18523f}
-button,.action{display:inline-block;background:#204e3d;color:white;border:0;border-radius:7px;padding:11px 18px;font:inherit;cursor:pointer;margin:8px 8px 8px 0;text-decoration:none}
-button:disabled{opacity:.55}
-.secondary{color:#204e3d;background:#e8eee7}
+input:focus,textarea:focus,select:focus{border-color:var(--accent)}
+label{display:block;margin:14px 0 5px;font-weight:700;font-size:.9rem}
 .trap{position:absolute;left:-9999px;height:0;overflow:hidden}
-.muted{color:#4f6b60}
-footer{padding:10px 0 34px;text-align:center}
-#result{font-weight:600}
+.price{color:var(--gold);font-weight:850}
+.footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);text-align:center}
+.footer a{color:var(--gold)}
+section[id]{scroll-margin-top:90px}
+button:disabled{opacity:.55}
+#result{font-weight:700;color:var(--accent)}
 </style>
 </head>
 <body>
 
-<header>
-  <strong>Kailas Digital Technology</strong>
-  <nav>
-    <a href="./index.html">Home &amp; About Us</a>
-    <a href="./services.html">Worldwide Services</a>
-  </nav>
+<header class="top">
+  <div class="wrap nav">
+    <div class="brand">✦ KAILAS <span>DIGITAL TECHNOLOGY</span></div>
+    <nav class="navlinks" aria-label="Main navigation">
+      <a href="index.html">Home &amp; About Us</a>
+      <a href="services.html">Worldwide Services</a>
+      <a href="services.html#inquiry">Inquiry</a>
+      <a href="my-account.html">My Account and Payments</a>
+      <a href="https://rzp.io/rzp/bqRgm9Jq">Pay Now</a>
+    </nav>
+  </div>
 </header>
 
 <main>
-  <h1>Enquiry, Reservation and Payments</h1>
-  <p>Tell Kailas what you need. No sign-in is required.</p>
-
-  <section id="about">
-    <h2>About Us</h2>
-    <p><strong>YOUR NAME</strong>, YOUR ROLE, Kailas Digital Technology.</p>
-    <p>Write two or three lines here about yourself and your experience, for example the services you have delivered and the kind of customers you work with.</p>
-    <p>Kailas Digital Technology provides practical AI, software and digital services for customers in India and worldwide, with transparent written quotations.</p>
+  <section class="wrap hero">
+    <div class="eyebrow">Enquiry • Reservation • Payments</div>
+    <h1>Your account.<br><em>No sign-in needed.</em></h1>
+    <p class="lead">Send an enquiry, reserve a consultation slot, or pay your agreed quotation, all in one place.</p>
+    <a class="btn primary" href="#enquiry">Send an enquiry</a>
+    <a class="btn" href="#reserve">Reserve a slot</a>
+    <a class="btn" href="#payments">Make a payment</a>
   </section>
 
-  <section id="enquiry">
-    <h2>Send an enquiry</h2>
-    <form id="form">
-      <label for="name">Name</label>
-      <input id="name" required maxlength="120" autocomplete="name">
-
-      <label for="email">Email</label>
-      <input id="email" type="email" required maxlength="160" autocomplete="email">
-
-      <label for="phone">Phone / WhatsApp (optional)</label>
-      <input id="phone" type="tel" maxlength="32" autocomplete="tel">
-
-      <label for="service">Interested service</label>
-      <select id="service">
-        <option>Not sure yet</option>
-        <option>AI Business Automation</option>
-        <option>Kailas Email Manager</option>
-        <option>Kailas Learning Technology</option>
-        <option>Kailas AI Assistant</option>
-        <option>Kailas AI Office</option>
-        <option>Social Media Management</option>
-        <option>Digital Advertising &amp; Marketing Automation</option>
-        <option>Software Development &amp; Solutions</option>
-        <option>WhatsApp Meta AI Business Solutions</option>
-        <option>AI Chatbot Development</option>
-        <option>AI Voiceover &amp; Audio Generation</option>
-        <option>AI Video Generation</option>
-        <option>AI Image Generation</option>
-        <option>Video Editing</option>
-        <option>Graphic Designing</option>
-        <option>AI-Based Blogs &amp; Articles</option>
-        <option>AI Content Services</option>
-        <option>Web Development</option>
-        <option>AI Tools Creation &amp; Development</option>
-        <option>Quotation and Payment Setup</option>
-        <option>Local Business Profile Setup</option>
-      </select>
-
-      <label for="message">What would you like help with?</label>
-      <textarea id="message" rows="5" required maxlength="3000" placeholder="Describe your project, the help you need and your preferred timeline."></textarea>
-
-      <div class="trap" aria-hidden="true">
-        <label for="website">Leave this empty</label>
-        <input id="website" tabindex="-1" autocomplete="off">
-      </div>
-
-      <label><input type="checkbox" id="consent" required> I agree that Kailas Digital Technology may contact me about this enquiry.</label>
-
-      <button type="submit" id="sendBtn">Send enquiry</button>
-      <p id="result" role="status"></p>
-    </form>
+  <section class="wrap section" id="about">
+    <div class="card">
+      <h2>About Us</h2>
+      <p><strong>YOUR NAME</strong>, YOUR ROLE, Kailas Digital Technology.</p>
+      <p class="muted">Write two or three lines here about yourself and your experience, for example the services you have delivered and the kind of customers you work with.</p>
+      <p class="muted">Kailas Digital Technology provides practical AI, software and digital services for customers in India and worldwide, with transparent written quotations.</p>
+    </div>
   </section>
 
-  <section id="reserve">
-    <h2>Reserve a slot</h2>
-    <p>Want a call or a consultation? Choose how you would like to reserve a time with us. A message is prepared for you to send.</p>
-    <a class="action" href="https://wa.me/919226929750?text=Hello%20Kailas%20Digital%20Technology%2C%20I%20would%20like%20to%20reserve%20a%20consultation%20slot.">Reserve on WhatsApp</a>
-    <a class="action secondary" href="mailto:kailas.digital.technology@gmail.com?subject=Reserve%20a%20consultation%20slot&body=Hello%2C%20I%20would%20like%20to%20reserve%20a%20consultation%20slot.%20My%20preferred%20date%20and%20time%3A%20">Reserve by email</a>
+  <section class="wrap section" id="enquiry">
+    <div class="card">
+      <h2>Send an enquiry</h2>
+      <form id="form">
+        <label for="name">Name</label>
+        <input id="name" required maxlength="120" autocomplete="name">
+
+        <label for="email">Email</label>
+        <input id="email" type="email" required maxlength="160" autocomplete="email">
+
+        <label for="phone">Phone / WhatsApp (optional)</label>
+        <input id="phone" type="tel" maxlength="32" autocomplete="tel">
+
+        <label for="service">Interested service</label>
+        <select id="service">
+          <option>Not sure yet</option>
+          <option>AI Business Automation</option>
+          <option>Kailas Email Manager</option>
+          <option>Kailas Learning Technology</option>
+          <option>Kailas AI Assistant</option>
+          <option>Kailas AI Office</option>
+          <option>Social Media Management</option>
+          <option>Digital Advertising &amp; Marketing Automation</option>
+          <option>Software Development &amp; Solutions</option>
+          <option>WhatsApp Meta AI Business Solutions</option>
+          <option>AI Chatbot Development</option>
+          <option>AI Voiceover &amp; Audio Generation</option>
+          <option>AI Video Generation</option>
+          <option>AI Image Generation</option>
+          <option>Video Editing</option>
+          <option>Graphic Designing</option>
+          <option>AI-Based Blogs &amp; Articles</option>
+          <option>AI Content Services</option>
+          <option>Web Development</option>
+          <option>AI Tools Creation &amp; Development</option>
+          <option>Quotation and Payment Setup</option>
+          <option>Local Business Profile Setup</option>
+        </select>
+
+        <label for="message">What would you like help with?</label>
+        <textarea id="message" rows="5" required maxlength="3000" placeholder="Describe your project, the help you need and your preferred timeline."></textarea>
+
+        <div class="trap" aria-hidden="true">
+          <label for="website">Leave this empty</label>
+          <input id="website" tabindex="-1" autocomplete="off">
+        </div>
+
+        <label><input type="checkbox" id="consent" required> I agree that Kailas Digital Technology may contact me about this enquiry.</label>
+
+        <button class="btn primary" type="submit" id="sendBtn">Send enquiry</button>
+        <p id="result" role="status"></p>
+      </form>
+    </div>
   </section>
 
-  <section id="payments">
-    <h2>Service payments (Razorpay)</h2>
-    <p>Pay the advance or balance agreed in your written quotation. Please confirm the amount with us before paying.</p>
-    <a class="action" href="https://rzp.io/rzp/bqRgm9Jq">Pay with Razorpay</a>
+  <section class="wrap section" id="reserve">
+    <div class="card">
+      <h2>Reserve a slot</h2>
+      <p class="muted">Want a call or a consultation? Choose how you would like to reserve a time with us. A message is prepared for you to send.</p>
+      <a class="btn primary" href="https://wa.me/919226929750?text=Hello%20Kailas%20Digital%20Technology%2C%20I%20would%20like%20to%20reserve%20a%20consultation%20slot.">Reserve on WhatsApp</a>
+      <a class="btn" href="mailto:kailas.digital.technology@gmail.com?subject=Reserve%20a%20consultation%20slot&body=Hello%2C%20I%20would%20like%20to%20reserve%20a%20consultation%20slot.%20My%20preferred%20date%20and%20time%3A%20">Reserve by email</a>
+    </div>
+  </section>
+
+  <section class="wrap section" id="payments">
+    <div class="card">
+      <h2>Service payments (Razorpay)</h2>
+      <p class="muted">Pay the advance or balance agreed in your written quotation. Please confirm the amount with us before paying.</p>
+      <p class="price">Secure payment through Razorpay</p>
+      <a class="btn primary" href="https://rzp.io/rzp/bqRgm9Jq">Pay with Razorpay</a>
+    </div>
   </section>
 </main>
 
-<footer>
-  <strong>Kailas Digital Technology</strong>
-  <h3>Contact Us</h3>
-  <p>
-    Email:<br>
-    <a href="mailto:kailas.digital.technology@gmail.com">kailas.digital.technology@gmail.com</a><br>
-    <a href="mailto:ghrushneshpatil@gmail.com">ghrushneshpatil@gmail.com</a>
-  </p>
-  <p>
-    WhatsApp:<br>
-    <a href="https://wa.me/919226929750">+91 92269 29750</a><br>
-    <a href="https://wa.me/917588688151">+91 75886 88151</a>
-  </p>
-  <p class="muted">kailasai.in &nbsp;|&nbsp; 🔒 Secure website (HTTPS)</p>
+<footer class="footer">
+  <div class="wrap">
+    <strong>Kailas Digital Technology</strong>
+    <h3>Contact Us</h3>
+    <p>
+      Email:<br>
+      <a href="mailto:kailas.digital.technology@gmail.com">kailas.digital.technology@gmail.com</a><br>
+      <a href="mailto:ghrushneshpatil@gmail.com">ghrushneshpatil@gmail.com</a>
+    </p>
+    <p>
+      WhatsApp:<br>
+      <a href="https://wa.me/919226929750">+91 92269 29750</a><br>
+      <a href="https://wa.me/917588688151">+91 75886 88151</a>
+    </p>
+    <p>kailasai.in &nbsp;|&nbsp; 🔒 Secure website (HTTPS)</p>
+  </div>
 </footer>
 
 <script type="module">
