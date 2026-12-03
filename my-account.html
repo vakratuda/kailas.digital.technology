@@ -1,112 +1,184 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Your customer account | Kailas</title>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Send an enquiry, reserve a slot, learn about Kailas Digital Technology and pay securely.">
+<title>My Account, Enquiry and Payments | Kailas Digital Technology</title>
 <style>
-*{box-sizing:border-box}body{margin:0;color:#16372e;background:#f2f5ee;font:17px/1.55 system-ui,sans-serif}header,main,footer{width:min(900px,92%);margin:auto}header{padding:20px 0;border-bottom:1px solid #bccbbf;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}main{padding:32px 0}h1{font:600 clamp(32px,5vw,52px)/1.1 Georgia,serif;margin:10px 0}h2{font-size:22px}form{background:white;padding:clamp(16px,4vw,38px);border:1px solid #cad6ca;border-radius:15px;margin:20px 0}label{display:block;font-weight:600;margin:16px 0 5px}input,select,textarea{width:100%;padding:12px;border:1px solid #92aaa0;border-radius:7px;font:inherit;background:white;color:inherit}input[type=checkbox]{width:auto}a{color:#18523f}button,.action{display:inline-block;background:#204e3d;color:white;border:0;border-radius:7px;padding:10px 16px;font:inherit;cursor:pointer;margin:6px 4px 6px 0}.secondary{color:#204e3d;background:#e8eee7}button:disabled{opacity:.55}fieldset{border:0;padding:0;margin:0;min-width:0}[hidden]{display:none!important}footer{padding-bottom:28px}#notice{overflow-wrap:anywhere}
-</style></head><body>
-<header><strong>Kailas Digital Technology</strong><a href="./services.html">Worldwide Services</a></header>
-<main><h1>Your customer account</h1><p>Choose a service and tell Kailas what you need. Your contact details are used to respond to your request.</p>
-<button id="login" disabled>Sign in with Google</button> <a href="./index.html">Continue to Kailas</a>
-<p id="notice" role="status">Loading Google sign-in…</p>
-<form id="profile" hidden><fieldset id="fields"><h2>Contact details and interests</h2>
-<label for="name">Name</label><input id="name" required maxlength="120" autocomplete="name">
-<label for="email">Signed-in email</label><input id="email" readonly type="email">
-<label for="phone">Phone / WhatsApp (optional)</label><input id="phone" type="tel" maxlength="32" autocomplete="tel">
-<label for="service">Interested service</label><select id="service"><option>Not sure yet</option><option>AI Business Automation</option><option>Kailas Email Manager</option><option>Kailas Learning Technology</option><option>Kailas AI Assistant</option><option>Kailas AI Office</option><option>Social Media Management</option><option>Digital Advertising &amp; Marketing Automation</option><option>Software Development &amp; Solutions</option><option>WhatsApp Meta AI Business Solutions</option><option>AI Chatbot Development</option><option>AI Voiceover &amp; Audio Generation</option><option>AI Video Generation</option><option>AI Image Generation</option><option>Video Editing</option><option>Graphic Designing</option><option>AI-Based Blogs &amp; Articles</option><option>AI Content Services</option><option>Web Development</option><option>AI Tools Creation &amp; Development</option><option>Quotation and Payment Setup</option><option>Local Business Profile Setup</option></select>
-<label><input type="checkbox" id="consent" required> I agree that Kailas Digital Technology may contact me about this service.</label>
-<button type="submit" value="save">Save my registration</button>
-<button type="button" id="remove" class="secondary" hidden>Remove my registration</button>
-<hr><h2>Customer enquiry</h2><label for="message">What would you like help with?</label>
-<textarea id="message" rows="5" maxlength="3000" placeholder="Describe your project, the help you need and your preferred timeline."></textarea>
-<button type="submit" value="send">Send enquiry</button>
-</fieldset></form><p id="result" role="status"></p>
-<h2>Service payments</h2><p>Pay the advance or balance agreed in your quotation.</p><a class="action" href="https://rzp.io/rzp/bqRgm9Jq">Pay with Razorpay</a>
-</main><footer><a href="mailto:kailas.digital.technology@gmail.com">Contact Kailas</a></footer>
+*{box-sizing:border-box}
+body{margin:0;color:#16372e;background:#f2f5ee;font:17px/1.55 system-ui,sans-serif}
+header,main,footer{width:min(900px,92%);margin:auto}
+header{padding:20px 0;border-bottom:1px solid #bccbbf;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header nav{display:flex;gap:16px;flex-wrap:wrap}
+main{padding:32px 0}
+h1{font:600 clamp(32px,5vw,52px)/1.1 Georgia,serif;margin:10px 0}
+h2{font-size:24px;margin-top:0}
+section{background:white;padding:clamp(16px,4vw,34px);border:1px solid #cad6ca;border-radius:15px;margin:22px 0}
+label{display:block;font-weight:600;margin:16px 0 5px}
+input,select,textarea{width:100%;padding:12px;border:1px solid #92aaa0;border-radius:7px;font:inherit;background:white;color:inherit}
+input[type=checkbox]{width:auto}
+a{color:#18523f}
+button,.action{display:inline-block;background:#204e3d;color:white;border:0;border-radius:7px;padding:11px 18px;font:inherit;cursor:pointer;margin:8px 8px 8px 0;text-decoration:none}
+button:disabled{opacity:.55}
+.secondary{color:#204e3d;background:#e8eee7}
+.trap{position:absolute;left:-9999px;height:0;overflow:hidden}
+.muted{color:#4f6b60}
+footer{padding:10px 0 34px;text-align:center}
+#result{font-weight:600}
+</style>
+</head>
+<body>
+
+<header>
+  <strong>Kailas Digital Technology</strong>
+  <nav>
+    <a href="./index.html">Home &amp; About Us</a>
+    <a href="./services.html">Worldwide Services</a>
+  </nav>
+</header>
+
+<main>
+  <h1>Enquiry, Reservation and Payments</h1>
+  <p>Tell Kailas what you need. No sign-in is required.</p>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p><strong>YOUR NAME</strong>, YOUR ROLE, Kailas Digital Technology.</p>
+    <p>Write two or three lines here about yourself and your experience, for example the services you have delivered and the kind of customers you work with.</p>
+    <p>Kailas Digital Technology provides practical AI, software and digital services for customers in India and worldwide, with transparent written quotations.</p>
+  </section>
+
+  <section id="enquiry">
+    <h2>Send an enquiry</h2>
+    <form id="form">
+      <label for="name">Name</label>
+      <input id="name" required maxlength="120" autocomplete="name">
+
+      <label for="email">Email</label>
+      <input id="email" type="email" required maxlength="160" autocomplete="email">
+
+      <label for="phone">Phone / WhatsApp (optional)</label>
+      <input id="phone" type="tel" maxlength="32" autocomplete="tel">
+
+      <label for="service">Interested service</label>
+      <select id="service">
+        <option>Not sure yet</option>
+        <option>AI Business Automation</option>
+        <option>Kailas Email Manager</option>
+        <option>Kailas Learning Technology</option>
+        <option>Kailas AI Assistant</option>
+        <option>Kailas AI Office</option>
+        <option>Social Media Management</option>
+        <option>Digital Advertising &amp; Marketing Automation</option>
+        <option>Software Development &amp; Solutions</option>
+        <option>WhatsApp Meta AI Business Solutions</option>
+        <option>AI Chatbot Development</option>
+        <option>AI Voiceover &amp; Audio Generation</option>
+        <option>AI Video Generation</option>
+        <option>AI Image Generation</option>
+        <option>Video Editing</option>
+        <option>Graphic Designing</option>
+        <option>AI-Based Blogs &amp; Articles</option>
+        <option>AI Content Services</option>
+        <option>Web Development</option>
+        <option>AI Tools Creation &amp; Development</option>
+        <option>Quotation and Payment Setup</option>
+        <option>Local Business Profile Setup</option>
+      </select>
+
+      <label for="message">What would you like help with?</label>
+      <textarea id="message" rows="5" required maxlength="3000" placeholder="Describe your project, the help you need and your preferred timeline."></textarea>
+
+      <div class="trap" aria-hidden="true">
+        <label for="website">Leave this empty</label>
+        <input id="website" tabindex="-1" autocomplete="off">
+      </div>
+
+      <label><input type="checkbox" id="consent" required> I agree that Kailas Digital Technology may contact me about this enquiry.</label>
+
+      <button type="submit" id="sendBtn">Send enquiry</button>
+      <p id="result" role="status"></p>
+    </form>
+  </section>
+
+  <section id="reserve">
+    <h2>Reserve a slot</h2>
+    <p>Want a call or a consultation? Choose how you would like to reserve a time with us. A message is prepared for you to send.</p>
+    <a class="action" href="https://wa.me/919226929750?text=Hello%20Kailas%20Digital%20Technology%2C%20I%20would%20like%20to%20reserve%20a%20consultation%20slot.">Reserve on WhatsApp</a>
+    <a class="action secondary" href="mailto:kailas.digital.technology@gmail.com?subject=Reserve%20a%20consultation%20slot&body=Hello%2C%20I%20would%20like%20to%20reserve%20a%20consultation%20slot.%20My%20preferred%20date%20and%20time%3A%20">Reserve by email</a>
+  </section>
+
+  <section id="payments">
+    <h2>Service payments (Razorpay)</h2>
+    <p>Pay the advance or balance agreed in your written quotation. Please confirm the amount with us before paying.</p>
+    <a class="action" href="https://rzp.io/rzp/bqRgm9Jq">Pay with Razorpay</a>
+  </section>
+</main>
+
+<footer>
+  <strong>Kailas Digital Technology</strong>
+  <h3>Contact Us</h3>
+  <p>
+    Email:<br>
+    <a href="mailto:kailas.digital.technology@gmail.com">kailas.digital.technology@gmail.com</a><br>
+    <a href="mailto:ghrushneshpatil@gmail.com">ghrushneshpatil@gmail.com</a>
+  </p>
+  <p>
+    WhatsApp:<br>
+    <a href="https://wa.me/919226929750">+91 92269 29750</a><br>
+    <a href="https://wa.me/917588688151">+91 75886 88151</a>
+  </p>
+  <p class="muted">kailasai.in &nbsp;|&nbsp; 🔒 Secure website (HTTPS)</p>
+</footer>
+
 <script type="module">
-const el = id => document.getElementById(id);
-try {
-const sdk = 'https://www.gstatic.com/firebasejs/13.4.0/';
-const [{initializeApp}, {getAuth,GoogleAuthProvider,onAuthStateChanged,signInWithPopup,signOut}, {getFirestore,doc,collection,getDocFromServer,setDoc,deleteDoc,writeBatch,serverTimestamp}] = await Promise.all(['firebase-app','firebase-auth','firebase-firestore'].map(name=>import(sdk+name+'.js')));
+import {initializeApp} from 'https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js';
+import {getFirestore,collection,addDoc,serverTimestamp} from 'https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js';
+
 const firebaseConfig = {
-    apiKey: "AIzaSyDp9tNljoRd02c9Osy_7aEpHk0iqt3imbA",
-    authDomain: "kailas-digital-technplogy.firebaseapp.com",
-    projectId: "kailas-digital-technplogy",
-    storageBucket: "kailas-digital-technplogy.firebasestorage.app",
-    messagingSenderId: "882338104239",
-    appId: "1:882338104239:web:ccb8ce8d0c1376e20fe55a",
-    measurementId: "G-7JJC5G17HH"
-  };
-const app = initializeApp(firebaseConfig);
-const auth = getAuth(app), db = getFirestore(app);
-let revision = 0;
-el('login').onclick = async () => {
-  try {
-    if(auth.currentUser) await signOut(auth);
-    else await signInWithPopup(auth,new GoogleAuthProvider());
-  } catch(error) { el('notice').textContent = 'Sign-in: '+error.code; }
+  apiKey: "AIzaSyDp9tNljoRd02c9Osy_7aEpHk0iqt3imbA",
+  authDomain: "kailas-digital-technplogy.firebaseapp.com",
+  projectId: "kailas-digital-technplogy",
+  storageBucket: "kailas-digital-technplogy.firebasestorage.app",
+  messagingSenderId: "882338104239",
+  appId: "1:882338104239:web:ccb8ce8d0c1376e20fe55a",
+  measurementId: "G-7JJC5G17HH"
 };
-onAuthStateChanged(auth, async user => {
-  const version = ++revision;
-  el('profile').reset();
-  el('profile').hidden = true;
-  el('remove').hidden = true;
-  el('result').textContent = '';
-  el('login').disabled = false;
-  el('login').textContent = user ? 'Sign out' : 'Sign in with Google';
-  el('notice').textContent = user ? 'Customer ID: '+user.uid : 'Sign in to register or send an enquiry.';
-  if(!user) return;
-  try {
-    const snapshot = await getDocFromServer(doc(db,'customerProfiles',user.uid));
-    if(version !== revision) return;
-    const saved = snapshot.data() || {};
-    el('name').value = saved.name || user.displayName || '';
-    el('email').value = user.email;
-    el('phone').value = saved.phone || '';
-    el('service').value = saved.service || 'Not sure yet';
-    el('consent').checked = saved.consent === true;
-    el('remove').hidden = !snapshot.exists();
-    el('fields').disabled = false;
-    el('profile').hidden = false;
-  } catch(error) { if(version === revision) el('result').textContent = 'Registration could not load. Refresh to retry or contact Kailas. '+error.code; }
-});
-el('profile').onsubmit = async event => {
+
+const db = getFirestore(initializeApp(firebaseConfig));
+const el = id => document.getElementById(id);
+
+el('form').addEventListener('submit', async event => {
   event.preventDefault();
-  const user = auth.currentUser, version = revision;
-  if(!user || el('fields').disabled) return;
-  const send = event.submitter?.value === 'send';
-  const message = el('message').value.trim();
-  const name = el('name').value.trim();
-  if(!name || (send && !message)) {
-    el('result').textContent = name ? 'Please enter your enquiry.' : 'Please enter your name.';
-    el(name ? 'message' : 'name').focus(); return;
+  const result = el('result');
+  const button = el('sendBtn');
+
+  // Spam trap: real people leave this empty.
+  if (el('website').value) { result.textContent = 'Thank you.'; return; }
+
+  button.disabled = true;
+  result.textContent = 'Sending...';
+  try {
+    await addDoc(collection(db, 'customerEnquiries'), {
+      source: 'account-page',
+      name: el('name').value.trim(),
+      email: el('email').value.trim(),
+      phone: el('phone').value.trim(),
+      service: el('service').value,
+      message: el('message').value.trim(),
+      consent: el('consent').checked,
+      createdAt: serverTimestamp()
+    });
+    result.textContent = 'Thank you. Your enquiry was sent to Kailas. We will contact you soon.';
+    event.target.reset();
+  } catch (error) {
+    result.textContent = 'Could not send your enquiry (' + (error.code || 'error') + '). Please email or WhatsApp us using the details below.';
+  } finally {
+    button.disabled = false;
   }
-  const profile = {name,email:user.email,phone:el('phone').value.trim(),service:el('service').value,consent:el('consent').checked,updatedAt:serverTimestamp()};
-  const ref = doc(db,'customerProfiles',user.uid);
-  el('fields').disabled = true;
-  try {
-    if(send) {
-      const batch = writeBatch(db);
-      batch.set(ref,profile);
-      batch.set(doc(collection(db,'customerEnquiries')),{...profile,customerId:user.uid,message});
-      await batch.commit();
-    } else await setDoc(ref,profile);
-    if(version !== revision) return;
-    el('remove').hidden = false;
-    if(send) el('message').value = '';
-    el('result').textContent = send ? 'Your enquiry was sent to Kailas.' : 'Your registration was saved.';
-  } catch(error) { if(version===revision) el('result').textContent='Could not confirm your submission. '+error.code; }
-  finally { if(version===revision) el('fields').disabled=false; }
-};
-el('remove').onclick = async () => {
-  const user=auth.currentUser, version=revision;
-  if(!user || !confirm('Remove your saved registration? Previously sent enquiries will remain with Kailas.')) return;
-  el('fields').disabled=true;
-  try {
-    await deleteDoc(doc(db,'customerProfiles',user.uid));
-    if(version!==revision) return;
-    el('profile').reset(); el('email').value=user.email; el('remove').hidden=true;
-    el('result').textContent='Registration removed.';
-  } catch(error) { if(version===revision) el('result').textContent='Could not remove registration. '+error.code; }
-  finally { if(version===revision) el('fields').disabled=false; }
-};
-} catch(error) {el('notice').textContent='Account services could not load. Open the published website and refresh to try again.';}
-</script></body></html>
+});
+</script>
+
+</body>
+</html>
