@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Five service areas covering 21 digital services from Kailas Digital Technology">
-<title>Our Services | Kailas Digital Technology</title>
+<meta name="description" content="Send an enquiry, reserve a slot, learn about Kailas Digital Technology and pay securely.">
+<title>My Account and Payments | Kailas Digital Technology</title>
 <style>
 :root{color-scheme:dark;--bg:#080e1d;--panel:#111b30;--panel2:#17243b;--line:#30405a;--ink:#edf4ff;--muted:#a7b6d0;--accent:#67d6e8;--gold:#ffc879}
 *{box-sizing:border-box}
@@ -19,35 +19,29 @@ button{cursor:pointer}
 .brand span{color:var(--accent)}
 .nav a,.btn{color:var(--ink);text-decoration:none}
 .navlinks{display:flex;gap:18px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
-.hero{padding:74px 0 58px}
+.hero{padding:60px 0 20px}
 .eyebrow{color:var(--accent);font-size:.84rem;font-weight:800;text-transform:uppercase;letter-spacing:2px}
-h1{font-size:clamp(2.4rem,5.4vw,4.7rem);line-height:1.08;margin:14px 0 20px;letter-spacing:-2px}
+h1{font-size:clamp(2.2rem,5vw,4rem);line-height:1.1;margin:14px 0 16px;letter-spacing:-1.5px}
 h1 em{font-style:normal;color:var(--accent)}
-h2{font-size:clamp(1.5rem,3vw,2.3rem);margin:0 0 12px}
+h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:0 0 12px}
 .lead{font-size:1.08rem;color:var(--muted);max-width:660px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--line);border-radius:12px;background:var(--panel2);padding:11px 17px;font-weight:700}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--line);border-radius:12px;background:var(--panel2);padding:11px 17px;font-weight:700;margin:8px 8px 0 0}
 .btn.primary{background:var(--accent);border-color:var(--accent);color:#07182a}
 .btn:hover,.card:hover{border-color:var(--accent)}
-.section{padding:42px 0 70px}
+.section{padding:24px 0 30px}
+.card{background:linear-gradient(160deg,var(--panel),#0d1629);border:1px solid var(--line);border-radius:19px;padding:26px;transition:border-color .2s}
 .muted{color:var(--muted)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:17px}
-.card{background:linear-gradient(160deg,var(--panel),#0d1629);border:1px solid var(--line);border-radius:19px;padding:22px;display:flex;flex-direction:column;gap:10px;transition:border-color .2s}
-.number{color:var(--accent);font-weight:850;font-size:.82rem}
-.card p{margin:0;color:var(--muted);flex:1}
-.card ul{color:var(--muted);padding-left:20px}
-.price{color:var(--gold);font-weight:850}
-.card .btn{margin-top:8px}
 input,select,textarea{width:100%;background:#0a1427;border:1px solid var(--line);border-radius:11px;color:var(--ink);padding:12px 13px;outline:none}
 input[type=checkbox]{width:auto}
 input:focus,textarea:focus,select:focus{border-color:var(--accent)}
-.panel{background:#0b1527;border:1px solid var(--line);border-radius:14px;padding:17px;margin-top:15px}
-label{display:block;margin:12px 0 5px;font-weight:700;font-size:.9rem}
+label{display:block;margin:14px 0 5px;font-weight:700;font-size:.9rem}
+.trap{position:absolute;left:-9999px;height:0;overflow:hidden}
+.price{color:var(--gold);font-weight:850}
 .footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);text-align:center}
 .footer a{color:var(--gold)}
-article[id],section[id]{scroll-margin-top:90px}
-.card:target{border-color:var(--accent)}
+section[id]{scroll-margin-top:90px}
 button:disabled{opacity:.55}
-#status{font-weight:700;color:var(--accent)}
+#result{font-weight:700;color:var(--accent)}
 </style>
 </head>
 <body>
@@ -57,8 +51,8 @@ button:disabled{opacity:.55}
     <div class="brand">&#10022; KAILAS <span>DIGITAL TECHNOLOGY</span></div>
     <nav class="navlinks" aria-label="Main navigation">
       <a href="index.html">Home &amp; About Us</a>
-      <a href="#services">Worldwide Services</a>
-      <a href="#inquiry">Inquiry</a>
+      <a href="services.html">Worldwide Services</a>
+      <a href="services.html#inquiry">Inquiry</a>
       <a href="my-account.html">My Account and Payments</a>
       <a href="https://rzp.io/rzp/bqRgm9Jq">Pay Now</a>
     </nav>
@@ -67,124 +61,94 @@ button:disabled{opacity:.55}
 
 <main>
   <section class="wrap hero">
-    <div class="eyebrow">Technology &bull; Creativity &bull; Automation</div>
-    <h1>Five service areas.<br><em>21 digital services.</em></h1>
-    <p class="lead">Grow your business with marketing, technology and creative solutions. Choose an area below and request a written quotation.</p>
-    <a class="btn primary" href="#services">Explore services</a>
+    <div class="eyebrow">Enquiry &bull; Reservation &bull; Payments</div>
+    <h1>Your account.<br><em>No sign-in needed.</em></h1>
+    <p class="lead">Send an enquiry, reserve a consultation slot, or pay your agreed quotation, all in one place.</p>
+    <a class="btn primary" href="#enquiry">Send an enquiry</a>
+    <a class="btn" href="#reserve">Reserve a slot</a>
+    <a class="btn" href="#payments">Make a payment</a>
   </section>
 
-  <section class="wrap section" id="services">
-    <h2>Our services</h2>
-    <div class="grid">
-
-      <article class="card" id="digital-marketing">
-        <span class="number">SERVICE AREA 01</span>
-        <h2>Digital Marketing &amp; Lead Generation</h2>
-        <p>Reach customers through advertising, local visibility and lead generation.</p>
-        <ul>
-          <li>Digital Advertising &amp; Marketing Automation</li>
-          <li>Local Business Profile Setup</li>
-        </ul>
-        <p class="price">Price by quotation</p>
-        <a class="btn primary" href="#inquiry" data-service="digital-marketing">Request quotation</a>
-      </article>
-
-      <article class="card" id="social-media">
-        <span class="number">SERVICE AREA 02</span>
-        <h2>Social Media Management</h2>
-        <p>Build a consistent social media presence with planned content and publishing approval.</p>
-        <ul>
-          <li>Social Media Management</li>
-        </ul>
-        <p class="price">Price by quotation</p>
-        <a class="btn primary" href="#inquiry" data-service="social-media">Request quotation</a>
-      </article>
-
-      <article class="card" id="web-development">
-        <span class="number">SERVICE AREA 03</span>
-        <h2>Website &amp; Software Development</h2>
-        <p>Develop websites, applications, custom AI tools and learning technology.</p>
-        <ul>
-          <li>Web Development</li>
-          <li>Software Development &amp; Solutions</li>
-          <li>AI Tools Creation &amp; Development</li>
-          <li>Kailas Learning Technology</li>
-        </ul>
-        <p class="price">Price by quotation</p>
-        <a class="btn primary" href="#inquiry" data-service="web-development">Request quotation</a>
-      </article>
-
-      <article class="card" id="ai-automation">
-        <span class="number">SERVICE AREA 04</span>
-        <h2>AI &amp; Business Automation</h2>
-        <p>Streamline business workflows, communications and customer support.</p>
-        <ul>
-          <li>AI Business Automation</li>
-          <li>Kailas Email Manager</li>
-          <li>Kailas AI Assistant</li>
-          <li>Kailas AI Office</li>
-          <li>WhatsApp Meta AI Business Solutions</li>
-          <li>AI Chatbot Development</li>
-        </ul>
-        <p class="price">Price by quotation</p>
-        <a class="btn primary" href="#inquiry" data-service="ai-automation">Request quotation</a>
-      </article>
-
-      <article class="card" id="creative-design">
-        <span class="number">SERVICE AREA 05</span>
-        <h2>Creative Design &amp; Advertising</h2>
-        <p>Create visual, audio, video and written content for your business.</p>
-        <ul>
-          <li>AI Voiceover &amp; Audio Generation</li>
-          <li>AI Video Generation</li>
-          <li>AI Image Generation</li>
-          <li>Video Editing</li>
-          <li>Graphic Designing</li>
-          <li>AI-Based Blogs &amp; Articles</li>
-          <li>AI Content Services</li>
-        </ul>
-        <p class="price">Price by quotation</p>
-        <a class="btn primary" href="#inquiry" data-service="creative-design">Request quotation</a>
-      </article>
-
+  <section class="wrap section" id="about">
+    <div class="card">
+      <h2>About Us</h2>
+      <p><strong>YOUR NAME</strong>, YOUR ROLE, Kailas Digital Technology.</p>
+      <p class="muted">Write two or three lines here about yourself and your experience, for example the services you have delivered and the kind of customers you work with.</p>
+      <p class="muted">Kailas Digital Technology provides practical AI, software and digital services for customers in India and worldwide, with transparent written quotations.</p>
     </div>
   </section>
 
-  <section class="wrap section" id="inquiry">
-    <h2>Tell us what you need</h2>
-    <form id="form" class="panel">
-      <label for="service">Service area</label>
-      <select id="service" required>
-        <option value="digital-marketing">Digital Marketing &amp; Lead Generation</option>
-        <option value="social-media">Social Media Management</option>
-        <option value="web-development">Website &amp; Software Development</option>
-        <option value="ai-automation">AI &amp; Business Automation</option>
-        <option value="creative-design">Creative Design &amp; Advertising</option>
-      </select>
+  <section class="wrap section" id="enquiry">
+    <div class="card">
+      <h2>Send an enquiry</h2>
+      <form id="form">
+        <label for="name">Name</label>
+        <input id="name" required maxlength="120" autocomplete="name">
 
-      <label for="name">Full name</label>
-      <input id="name" required maxlength="120">
+        <label for="email">Email</label>
+        <input id="email" type="email" required maxlength="160" autocomplete="email">
 
-      <label for="contact">Email or WhatsApp</label>
-      <input id="contact" required maxlength="120">
+        <label for="phone">Phone / WhatsApp (optional)</label>
+        <input id="phone" type="tel" maxlength="32" autocomplete="tel">
 
-      <label for="business">Business name or type</label>
-      <input id="business" maxlength="120">
+        <label for="service">Interested service</label>
+        <select id="service">
+          <option>Not sure yet</option>
+          <option>AI Business Automation</option>
+          <option>Kailas Email Manager</option>
+          <option>Kailas Learning Technology</option>
+          <option>Kailas AI Assistant</option>
+          <option>Kailas AI Office</option>
+          <option>Social Media Management</option>
+          <option>Digital Advertising &amp; Marketing Automation</option>
+          <option>Software Development &amp; Solutions</option>
+          <option>WhatsApp Meta AI Business Solutions</option>
+          <option>AI Chatbot Development</option>
+          <option>AI Voiceover &amp; Audio Generation</option>
+          <option>AI Video Generation</option>
+          <option>AI Image Generation</option>
+          <option>Video Editing</option>
+          <option>Graphic Designing</option>
+          <option>AI-Based Blogs &amp; Articles</option>
+          <option>AI Content Services</option>
+          <option>Web Development</option>
+          <option>AI Tools Creation &amp; Development</option>
+          <option>Quotation and Payment Setup</option>
+          <option>Local Business Profile Setup</option>
+        </select>
 
-      <label for="details">Requirements</label>
-      <textarea id="details" required rows="5" maxlength="3000"></textarea>
+        <label for="message">What would you like help with?</label>
+        <textarea id="message" rows="5" required maxlength="3000" placeholder="Describe your project, the help you need and your preferred timeline."></textarea>
 
-      <label><input type="checkbox" id="consent" required> I agree to share these details so Kailas can contact me with a quotation.</label>
+        <div class="trap" aria-hidden="true">
+          <label for="website">Leave this empty</label>
+          <input id="website" tabindex="-1" autocomplete="off">
+        </div>
 
-      <button class="btn primary" type="submit" id="submitBtn">Send inquiry</button>
-      <p id="status" role="status"></p>
-    </form>
+        <label><input type="checkbox" id="consent" required> I agree that Kailas Digital Technology may contact me about this enquiry.</label>
+
+        <button class="btn primary" type="submit" id="sendBtn">Send enquiry</button>
+        <p id="result" role="status"></p>
+      </form>
+    </div>
   </section>
 
-  <section class="wrap section">
-    <h2>How we work</h2>
-    <p>Requirements and feasibility &rarr; Written quotation and approval &rarr; Production, testing and delivery.</p>
-    <p class="muted">Final prices, third-party costs and payment terms are agreed before work begins.</p>
+  <section class="wrap section" id="reserve">
+    <div class="card">
+      <h2>Reserve a slot</h2>
+      <p class="muted">Want a call or a consultation? Choose how you would like to reserve a time with us. A message is prepared for you to send.</p>
+      <a class="btn primary" href="https://wa.me/919226929750?text=Hello%20Kailas%20Digital%20Technology%2C%20I%20would%20like%20to%20reserve%20a%20consultation%20slot.">Reserve on WhatsApp</a>
+      <a class="btn" href="mailto:kailas.digital.technology@gmail.com?subject=Reserve%20a%20consultation%20slot&body=Hello%2C%20I%20would%20like%20to%20reserve%20a%20consultation%20slot.%20My%20preferred%20date%20and%20time%3A%20">Reserve by email</a>
+    </div>
+  </section>
+
+  <section class="wrap section" id="payments">
+    <div class="card">
+      <h2>Service payments (Razorpay)</h2>
+      <p class="muted">Pay the advance or balance agreed in your written quotation. Please confirm the amount with us before paying.</p>
+      <p class="price">Secure payment through Razorpay</p>
+      <a class="btn primary" href="https://rzp.io/rzp/bqRgm9Jq">Pay with Razorpay</a>
+    </div>
   </section>
 </main>
 
@@ -208,48 +172,35 @@ button:disabled{opacity:.55}
 
 <script>
 var BACKEND = 'https://kailas-backend-git-400621310844.asia-south1.run.app';
-var service = document.getElementById('service');
+var el = function (id) { return document.getElementById(id); };
 
-function sync() {
-  var id = location.hash.slice(1);
-  for (var i = 0; i < service.options.length; i++) {
-    if (service.options[i].value === id) { service.value = id; }
-  }
-}
-window.addEventListener('hashchange', sync);
-sync();
-
-document.querySelectorAll('[data-service]').forEach(function (a) {
-  a.addEventListener('click', function () { service.value = a.getAttribute('data-service'); });
-});
-
-document.getElementById('form').addEventListener('submit', async function (event) {
+el('form').addEventListener('submit', async function (event) {
   event.preventDefault();
-  var status = document.getElementById('status');
-  var button = document.getElementById('submitBtn');
+  var result = el('result');
+  var button = el('sendBtn');
   button.disabled = true;
-  status.textContent = 'Sending...';
+  result.textContent = 'Sending...';
   try {
     var response = await fetch(BACKEND + '/api/enquiry', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
-        source: 'services-page',
-        service: service.options[service.selectedIndex].textContent,
-        name: document.getElementById('name').value.trim(),
-        contact: document.getElementById('contact').value.trim(),
-        business: document.getElementById('business').value.trim(),
-        message: document.getElementById('details').value.trim(),
-        consent: document.getElementById('consent').checked
+        source: 'account-page',
+        name: el('name').value.trim(),
+        email: el('email').value.trim(),
+        phone: el('phone').value.trim(),
+        service: el('service').value,
+        message: el('message').value.trim(),
+        consent: el('consent').checked,
+        website: el('website').value
       })
     });
     var data = await response.json();
     if (!response.ok || !data.ok) { throw new Error(data.error || 'Request failed'); }
-    status.textContent = 'Thank you. Your inquiry was sent to Kailas. We will contact you soon.';
+    result.textContent = 'Thank you. Your enquiry was sent to Kailas. We will contact you soon.';
     event.target.reset();
-    sync();
   } catch (error) {
-    status.textContent = 'Could not send your inquiry. Please email or WhatsApp us using the details below.';
+    result.textContent = 'Could not send your enquiry. Please email or WhatsApp us using the details below.';
   } finally {
     button.disabled = false;
   }
