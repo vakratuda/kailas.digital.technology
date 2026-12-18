@@ -170,48 +170,37 @@ button:disabled{opacity:.55}
   </div>
 </footer>
 
-<script type="module">
-import {initializeApp} from 'https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js';
-import {getFirestore,collection,addDoc,serverTimestamp} from 'https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js';
-
-const firebaseConfig = {
-  apiKey: "AIzaSyDp9tNljoRd02c9Osy_7aEpHk0iqt3imbA",
-  authDomain: "kailas-digital-technplogy.firebaseapp.com",
-  projectId: "kailas-digital-technplogy",
-  storageBucket: "kailas-digital-technplogy.firebasestorage.app",
-  messagingSenderId: "882338104239",
-  appId: "1:882338104239:web:ccb8ce8d0c1376e20fe55a",
-  measurementId: "G-7JJC5G17HH"
-};
-
-const db = getFirestore(initializeApp(firebaseConfig));
+<script>
+const BACKEND = 'https://kailas-backend-git-400621310844.asia-south1.run.app';
 const el = id => document.getElementById(id);
 
 el('form').addEventListener('submit', async event => {
   event.preventDefault();
   const result = el('result');
   const button = el('sendBtn');
-
-  // Spam trap: real people leave this empty.
-  if (el('website').value) { result.textContent = 'Thank you.'; return; }
-
   button.disabled = true;
   result.textContent = 'Sending...';
   try {
-    await addDoc(collection(db, 'customerEnquiries'), {
-      source: 'account-page',
-      name: el('name').value.trim(),
-      email: el('email').value.trim(),
-      phone: el('phone').value.trim(),
-      service: el('service').value,
-      message: el('message').value.trim(),
-      consent: el('consent').checked,
-      createdAt: serverTimestamp()
+    const response = await fetch(BACKEND + '/api/enquiry', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        source: 'account-page',
+        name: el('name').value.trim(),
+        email: el('email').value.trim(),
+        phone: el('phone').value.trim(),
+        service: el('service').value,
+        message: el('message').value.trim(),
+        consent: el('consent').checked,
+        website: el('website').value
+      })
     });
+    const data = await response.json();
+    if (!response.ok || !data.ok) throw new Error(data.error || 'Request failed');
     result.textContent = 'Thank you. Your enquiry was sent to Kailas. We will contact you soon.';
     event.target.reset();
   } catch (error) {
-    result.textContent = 'Could not send your enquiry (' + (error.code || 'error') + '). Please email or WhatsApp us using the details below.';
+    result.textContent = 'Could not send your enquiry. Please email or WhatsApp us using the details below.';
   } finally {
     button.disabled = false;
   }
